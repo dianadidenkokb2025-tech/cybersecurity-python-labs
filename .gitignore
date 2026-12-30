@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+labs/lab01/data/*.csv
+labs/lab01/data/log.json
